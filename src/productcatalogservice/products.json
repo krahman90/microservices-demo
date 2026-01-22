@@ -107,6 +107,18 @@
                 "nanos": 990000000
             },
             "categories": ["kitchen"]
-        }
+        },
+      {
+        "id": "6E92ZMYYFZZ",
+        "name": "Plate",
+        "description": "A simple plate with a mustard interior.",
+        "picture": "/static/img/products/mug.jpg",
+        "priceUsd": {
+          "currencyCode": "USD",
+          "units": 5,
+          "nanos": 980000000
+        },
+        "categories": ["kitchen"]
+      }
     ]
 }
